@@ -1,4 +1,4 @@
-7 — Sistema de Notificações
+Sistema de Notificações
 Muito usado em:
 ●​ fintech​
 ●​ marketplace​
