@@ -1,0 +1,24 @@
+{
+  "name": "cliente",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:1": "vite --port 5173",
+    "dev:2": "vite --port 5174 --bypass-lock",
+    "dev:3": "vite --port 5175 --bypass-lock",
+    "dev:all": "run-p dev:1 dev:2 dev:3",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.4"
+  }
+}

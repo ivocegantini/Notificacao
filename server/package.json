@@ -1,0 +1,19 @@
+{
+  "name": "socket-chat-example",
+  "version": "0.0.1",
+  "description": "my first socket.io app",
+  "type": "module",
+  "dependencies": {
+    "amqplib": "^2.4.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.22.3",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4",
+    "socket.io-rabbitmq": "^0.1.0"
+  },
+  "license": "MIT",
+  "scripts": {
+    "server": "node --watch --env-file=.env server.js"
+  }
+}
